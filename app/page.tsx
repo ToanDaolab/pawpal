@@ -105,28 +105,20 @@ export default function HomePage() {
             {[
               {
                 name: "Sweet Pickle Relish Shirt",
-                price: "$18.99",
-                originalPrice: "$22.99",
                 image: "https://pettryon.com/imgs/comparison/clothes-1.png",
               },
               {
                 name: "Horse Pattern Shirt",
-                price: "$22.99",
-                originalPrice: "$26.99",
                 image:
                   "https://sjc.microlink.io/jcKxw5-8eM8_AzB0Svuxc36l6d9DoazEDLQQ9wXIg0XS6jyLKoFfl73OklVVQTc4o9ZcOfjtbb3Ej5jw0o7pqg.jpeg",
               },
               {
                 name: "Mouse Pattern Vest",
-                price: "$19.99",
-                originalPrice: "$24.99",
                 image:
                   "https://sjc.microlink.io/eqKZ0_tJqOxjSW2qEHeO221504c8EHc38foJIpN4l9YMEvJsb-mZeJvqQe6y6R0iFoOAikkBFWAxbdR6ay1_Sg.jpeg",
               },
               {
                 name: "Pink Knitted Sweater",
-                price: "$24.99",
-                originalPrice: null,
                 image:
                   "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/download-WzUPR7t90EfPO5chdVoo2JOaSuj0Zz.png",
               },
@@ -142,12 +134,7 @@ export default function HomePage() {
                   />
                   <div className="p-4">
                     <h3 className="font-semibold mb-2 text-sm">{product.name}</h3>
-                    <div className="flex items-center gap-2 mb-3">
-                      <span className="text-blue-600 font-bold">{product.price}</span>
-                      {product.originalPrice && (
-                        <span className="text-gray-500 line-through text-sm">{product.originalPrice}</span>
-                      )}
-                    </div>
+                    {/* Đã xóa phần hiển thị giá */}
                     <Button size="sm" className="w-full bg-blue-600 hover:bg-blue-700">
                       {t("addToCart", lang)}
                     </Button>

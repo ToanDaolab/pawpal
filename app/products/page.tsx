@@ -20,7 +20,6 @@ const pets = [
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/istockphoto-485193268-612x612.jpg-upNx3qnoPDRrqBboKR0mxc2ELvggNi.jpeg",
     description: "elegantBlackCat",
-    price: "tryOnAvailable",
   },
   {
     id: 2,
@@ -29,7 +28,6 @@ const pets = [
     breed: "Chó Bulldog Anh",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6-NdwG47e87YH4NjiPDekjqRMj30UqOR.avif",
     description: "friendlyBulldog",
-    price: "tryOnAvailable",
   },
   {
     id: 3,
@@ -38,7 +36,6 @@ const pets = [
     breed: "Mèo đen",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7.jpg-VkYIghqmFQsvhSQmCi5beVNr0K0khE.jpeg",
     description: "mysteriousBlackCat",
-    price: "tryOnAvailable",
   },
   {
     id: 4,
@@ -47,7 +44,6 @@ const pets = [
     breed: "Chó Beagle",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8.jpg-U0BFLZx82ki66pvNsBPAV1greNFCfz.jpeg",
     description: "playfulBeagle",
-    price: "tryOnAvailable",
   },
   {
     id: 5,
@@ -56,7 +52,6 @@ const pets = [
     breed: "Mèo Ragdoll",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-7DnVd3zPubW0TPelytWNybsSzpsTEl.png",
     description: "fluffyRagdoll",
-    price: "tryOnAvailable",
   },
   {
     id: 6,
@@ -65,7 +60,6 @@ const pets = [
     breed: "Chó Poodle",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-BiSPk0wr5OGJpDIVBL2DUrhI03WoUT.png",
     description: "adorablePoodle",
-    price: "tryOnAvailable",
   },
   {
     id: 7,
@@ -74,7 +68,6 @@ const pets = [
     breed: "Mèo Tabby",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-2FAXHQUQwRsFSeTK7zPQXBjRPUzJeb.png",
     description: "beautifulTabby",
-    price: "tryOnAvailable",
   },
   {
     id: 8,
@@ -83,7 +76,6 @@ const pets = [
     breed: "Chó Jack Russell Terrier",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-pV4ohfeJ9Dc0nGlQWnLb38eWxnyaap.png",
     description: "energeticTerrier",
-    price: "tryOnAvailable",
   },
 ]
 
@@ -93,7 +85,6 @@ const clothesData = {
     {
       id: 11,
       name: "Áo vest xám trang trọng",
-      price: 34.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1.1-C7cvgf7PMCdazZFJjPwXIBRR0ZNQr4.png",
       category: "Trang phục trang trọng",
       petId: 1,
@@ -101,7 +92,6 @@ const clothesData = {
     {
       id: 12,
       name: "Áo thun thuyền buồm",
-      price: 19.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2.1-K3GNhb3zzLcmzFpNzfrrnN0o61fXg6.png",
       category: "Áo thun",
       petId: 1,
@@ -109,7 +99,6 @@ const clothesData = {
     {
       id: 13,
       name: "Áo thun pháo hoa nhỏ",
-      price: 18.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3.1-yS2gKcovyxEeEJ54B6lK2DDM7Lyhh7.png",
       category: "Áo thun",
       petId: 1,
@@ -117,7 +106,6 @@ const clothesData = {
     {
       id: 14,
       name: "Áo thun thỏ hồng sọc",
-      price: 17.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4.1-FmQIApvj28B8zTTODBxqTnaj9DiG0L.png",
       category: "Áo thun",
       petId: 1,
@@ -125,7 +113,6 @@ const clothesData = {
     {
       id: 15,
       name: "Áo thun chấm bi cầu vồng",
-      price: 16.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5.1-Vvw9bTCMbQp3aPtO1WDnvyfRlKmW9H.png",
       category: "Áo thun",
       petId: 1,
@@ -133,7 +120,6 @@ const clothesData = {
     {
       id: 16,
       name: "Váy hoa hồng",
-      price: 29.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7.1-NkVlrR4oMkeJ929hv4sJcAfyR0WHbK.png",
       category: "Váy",
       petId: 1,
@@ -141,7 +127,6 @@ const clothesData = {
     {
       id: 17,
       name: "Váy họa tiết lá xanh",
-      price: 28.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6.2.jpg-GzBLj6jAp58Zp36Y8Gm5glva1jwOgX.png",
       category: "Váy",
       petId: 1,
@@ -149,7 +134,6 @@ const clothesData = {
     {
       id: 18,
       name: "Váy hoa đen thanh lịch",
-      price: 32.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8.1-Q4XSw0UFABMxMhriWW6ouGgXrwlssH.png",
       category: "Váy",
       petId: 1,
@@ -159,7 +143,6 @@ const clothesData = {
     {
       id: 21,
       name: "Yếm jean",
-      price: 39.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1.1.jpg-1tzy3TVeEePuKxuoIH6EJuTgw4qEoq.jpeg",
       category: "Yếm",
       petId: 2,
@@ -167,7 +150,6 @@ const clothesData = {
     {
       id: 22,
       name: "Áo Hawaii xanh navy",
-      price: 24.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2.1-9bPhp9c42ndrChC6IAdAsoa3p8TUq9.png",
       category: "Áo Hawaii",
       petId: 2,
@@ -175,7 +157,6 @@ const clothesData = {
     {
       id: 23,
       name: "Áo Hawaii xanh dương",
-      price: 24.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3.1-xXWKdq9sSYJFBAgmnPstX1Piv3DKo5.png",
       category: "Áo Hawaii",
       petId: 2,
@@ -183,7 +164,6 @@ const clothesData = {
     {
       id: 24,
       name: "Áo Hawaii kem",
-      price: 24.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4.1-Wf6nYbOGlADcavBGRdivmcVBTO9bx9.png",
       category: "Áo Hawaii",
       petId: 2,
@@ -191,7 +171,6 @@ const clothesData = {
     {
       id: 25,
       name: "Áo hoa dâm bụt nhiệt đới",
-      price: 26.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5.1-jibefnBbyqoIDUzoNZAaEU57XXH6Pq.png",
       category: "Áo Hawaii",
       petId: 2,
@@ -199,7 +178,6 @@ const clothesData = {
     {
       id: 26,
       name: "Yếm gấu teddy",
-      price: 32.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7.1-uG5TqmL5w5XXDpeumDialkRwWIWo5L.png",
       category: "Yếm",
       petId: 2,
@@ -209,7 +187,6 @@ const clothesData = {
     {
       id: 31,
       name: "Áo dây cam quýt",
-      price: 22.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1.1-ydSgyJ1ZULI2MDe9MrL8tVKgUEyBYs.png",
       category: "Áo dây",
       petId: 3,
@@ -217,7 +194,6 @@ const clothesData = {
     {
       id: 32,
       name: "Áo nỉ hoa hồng",
-      price: 28.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2.1.jpg-UKMyTFizZZdJiIhAf1zeLh1HzGZKge.jpeg",
       category: "Áo nỉ",
       petId: 3,
@@ -225,7 +201,6 @@ const clothesData = {
     {
       id: 33,
       name: "Áo len trái tim hồng",
-      price: 26.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3.1-VwRHGFH3KeCVQtIKT0cnCqtLR3OuVM.png",
       category: "Áo len",
       petId: 3,
@@ -233,7 +208,6 @@ const clothesData = {
     {
       id: 34,
       name: "Áo thể thao",
-      price: 24.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4.1.jpg-Ha6wwvyjgKOlVQ0ArYi3VybWUNLkiV.jpeg",
       category: "Áo thể thao",
       petId: 3,
@@ -241,7 +215,6 @@ const clothesData = {
     {
       id: 35,
       name: "Áo len hồng Fairisle",
-      price: 32.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5.1.jpg-Z1yaNNXbbvPsVmK5PsADR0WzrOM0x9.jpeg",
       category: "Áo len",
       petId: 3,
@@ -249,7 +222,6 @@ const clothesData = {
     {
       id: 36,
       name: "Áo len họa tiết trái tim xám",
-      price: 29.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6.1-xMAIlg2NbBojJF9smWV0VzLrXYR3bC.png",
       category: "Áo len",
       petId: 3,
@@ -257,7 +229,6 @@ const clothesData = {
     {
       id: 37,
       name: "Áo vest trái tim hồng xếp ly",
-      price: 27.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7.1-BD4a2DHju077bB7r1VXqeHp1bpMmTb.webp",
       category: "Áo vest",
       petId: 3,
@@ -265,7 +236,6 @@ const clothesData = {
     {
       id: 38,
       name: "Áo vest cam quýt",
-      price: 25.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/8.1-DffLtrvtUTBTSXxIaqDERGbNShlg1Y.png",
       category: "Áo vest",
       petId: 3,
@@ -275,7 +245,6 @@ const clothesData = {
     {
       id: 41,
       name: "Áo vest lót bông xanh navy",
-      price: 32.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1.1.jpg-QqOOhg9ioI1E9eu4tCZkv7qKWhRCDM.jpeg",
       category: "Áo vest mùa đông",
       petId: 4,
@@ -283,7 +252,6 @@ const clothesData = {
     {
       id: 42,
       name: "Áo vest lót bông olive",
-      price: 32.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2.1-Sju1ewgSmH3IP11ESK3CWoXUjY8DsZ.webp",
       category: "Áo vest mùa đông",
       petId: 4,
@@ -291,7 +259,6 @@ const clothesData = {
     {
       id: 43,
       name: "Trang phục tuần lộc",
-      price: 29.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3.1.jpg-zsju7YbWdNjnRicZso6io4bpOLvy7Y.jpeg",
       category: "Trang phục hóa trang",
       petId: 4,
@@ -299,7 +266,6 @@ const clothesData = {
     {
       id: 44,
       name: "Áo vest lót bông tím",
-      price: 32.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4.1.jpg-sLPAky2jXpQlac20MzAMnSXmGAwaid.jpeg",
       category: "Áo vest mùa đông",
       petId: 4,
@@ -307,7 +273,6 @@ const clothesData = {
     {
       id: 45,
       name: "Đồ ngủ vịt cao su",
-      price: 28.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5.1.jpg-UtMKZEer4E0JopfrrbVY6MwG4lkfop.jpeg",
       category: "Đồ ngủ",
       petId: 4,
@@ -315,7 +280,6 @@ const clothesData = {
     {
       id: 46,
       name: "Bộ đồ thể thao xám",
-      price: 35.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6.1.jpg-Upo8kjlsBagwSoRjFh46Qb00iFjrwE.jpeg",
       category: "Bộ đồ thể thao",
       petId: 4,
@@ -323,7 +287,6 @@ const clothesData = {
     {
       id: 47,
       name: "Áo hoodie cao cấp",
-      price: 49.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7.1.jpg-fez0lSgikbbpkI3EWZi0qv9u0dIyaS.jpeg",
       category: "Áo hoodie thiết kế",
       petId: 4,
@@ -333,7 +296,6 @@ const clothesData = {
     {
       id: 51,
       name: "Áo thun dưa chua ngọt",
-      price: 21.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-HW9HczTCAN71rsaHrqT1rki5QRjhlL.png",
       category: "Áo thun",
       petId: 5,
@@ -341,7 +303,6 @@ const clothesData = {
     {
       id: 52,
       name: "Áo thun hoa sọc xanh",
-      price: 19.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-7ZAAJ5Naz5Jl0ASbmnxfq88NqEhhds.png",
       category: "Áo thun",
       petId: 5,
@@ -349,7 +310,6 @@ const clothesData = {
     {
       id: 53,
       name: "Áo thun sọc cầu vồng",
-      price: 23.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-6KSSYpGYptaTfUYun3VnnOZnyQDVPQ.png",
       category: "Áo thun",
       petId: 5,
@@ -357,7 +317,6 @@ const clothesData = {
     {
       id: 54,
       name: "Áo len xám đan cáp",
-      price: 34.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-zUNuhqBaukAu8dkMUVWUMlgoZ2K2s8.png",
       category: "Áo len",
       petId: 5,
@@ -367,7 +326,6 @@ const clothesData = {
     {
       id: 61,
       name: "Áo thun họa tiết ngựa",
-      price: 20.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Y3wIjlXFY7yJexxo1Iwxnqd3933vB7.png",
       category: "Áo thun",
       petId: 6,
@@ -375,7 +333,6 @@ const clothesData = {
     {
       id: 62,
       name: "Áo thun Mr. Cool kính râm",
-      price: 18.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Apr6fnL0OKMnx20Hj9yCEjGFXOSwbs.png",
       category: "Áo thun",
       petId: 6,
@@ -383,7 +340,6 @@ const clothesData = {
     {
       id: 63,
       name: "Áo thun Uncle Sam yêu nước",
-      price: 22.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-you3fWZD7aSvnSD3oXvizj5TlbMpbW.png",
       category: "Áo thun",
       petId: 6,
@@ -391,7 +347,6 @@ const clothesData = {
     {
       id: 64,
       name: "Áo thun 'Con cưng của mẹ'",
-      price: 17.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Y4bTMGvDMsTUlhzMm3W40FST6MOsWp.png",
       category: "Áo thun",
       petId: 6,
@@ -401,7 +356,6 @@ const clothesData = {
     {
       id: 71,
       name: "Áo vest chuột và phô mai",
-      price: 19.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-7myfZHuvMQeEPvIuZFYS0CXpgcsarK.png",
       category: "Áo vest",
       petId: 7,
@@ -409,7 +363,6 @@ const clothesData = {
     {
       id: 72,
       name: "Áo hoodie hoa hồng",
-      price: 26.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-2C3HJcybzywmEQWIe7d2cqBkoq8Los.png",
       category: "Áo hoodie",
       petId: 7,
@@ -417,7 +370,6 @@ const clothesData = {
     {
       id: 73,
       name: "Khăn bandana sao yêu nước",
-      price: 15.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-9YsB1xjIEe2aixqJgYI5tsomTayjWg.png",
       category: "Khăn bandana",
       petId: 7,
@@ -425,7 +377,6 @@ const clothesData = {
     {
       id: 74,
       name: "Áo sơ mi chấm bi san hô",
-      price: 22.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-FbV550IroNCMAn3Yrcl214V6xIM9JD.png",
       category: "Áo sơ mi",
       petId: 7,
@@ -433,7 +384,6 @@ const clothesData = {
     {
       id: 75,
       name: "Áo sơ mi chấm bi xanh sage",
-      price: 22.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-0Qj9L9wjTWL012J2S0B8rEjTAu3Vrq.png",
       category: "Áo sơ mi",
       petId: 7,
@@ -443,7 +393,6 @@ const clothesData = {
     {
       id: 81,
       name: "Áo bóng chày số 100",
-      price: 24.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Xtm5B81jqlGZ5wErsBs3ZSEJzNg9iT.png",
       category: "Áo thể thao",
       petId: 8,
@@ -451,7 +400,6 @@ const clothesData = {
     {
       id: 82,
       name: "Áo thun cờ Mỹ",
-      price: 18.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-hpAXwvfWl0UYWndTRdzbaL3jprGyGU.png",
       category: "Áo thun",
       petId: 8,
@@ -459,7 +407,6 @@ const clothesData = {
     {
       id: 83,
       name: "Áo phao an toàn",
-      price: 32.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-8EHWiOaMPhG1gkQybZNRwfOdhffoTR.png",
       category: "Áo an toàn",
       petId: 8,
@@ -467,7 +414,6 @@ const clothesData = {
     {
       id: 84,
       name: "Bộ đồ mưa xám",
-      price: 28.99,
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-tAWQ3hAepMk7rbCSHfvFO87GAB1Fcq.png",
       category: "Đồ mưa",
       petId: 8,
@@ -590,7 +536,6 @@ const otherProducts = [
   {
     id: 4,
     name: "Cổ áo nơ",
-    price: 9.99,
     rating: 4.3,
     reviews: 156,
     category: "Phụ kiện",
@@ -600,7 +545,6 @@ const otherProducts = [
   {
     id: 5,
     name: "Áo khoác mùa đông",
-    price: 29.99,
     rating: 4.6,
     reviews: 89,
     category: "Quần áo",
@@ -837,7 +781,6 @@ export default function ProductsPage() {
                     <h3 className="font-semibold text-lg mb-1">{pet.name}</h3>
                     <p className="text-gray-600 text-sm mb-2">{t(pet.description, lang)}</p>
                     <div className="flex items-center justify-between">
-                      <span className="text-purple-600 font-medium">{t(pet.price, lang)}</span>
                       <Button size="sm" className="bg-purple-600 hover:bg-purple-700">
                         {t("startTryOn", lang)}
                       </Button>
@@ -861,35 +804,35 @@ export default function ProductsPage() {
 
           {/* Progress Steps */}
           <div className="flex justify-center mb-8">
-            <div className="flex items-center space-x-4">
-              <div className={`flex items-center space-x-2 ${selectedPet ? "text-blue-600" : "text-gray-400"}`}>
-                <div
-                  className={`w-8 h-8 rounded-full flex items-center justify-center ${selectedPet ? "bg-blue-600 text-white" : "bg-gray-200"}`}
-                >
-                  1
+              <div className="flex items-center space-x-4">
+                <div className={`flex items-center space-x-2 ${selectedPet ? "text-blue-600" : "text-gray-400"}`}>
+                  <div
+                    className={`w-8 h-8 rounded-full flex items-center justify-center ${selectedPet ? "bg-blue-600 text-white" : "bg-gray-200"}`}
+                  >
+                    1
+                  </div>
+                  <span className="font-medium">{t("choosePet", lang)}</span>
                 </div>
-                <span className="font-medium">{t("choosePet", lang)}</span>
-              </div>
-              <ArrowRight className="w-5 h-5 text-gray-400" />
-              <div className={`flex items-center space-x-2 ${selectedClothing ? "text-blue-600" : "text-gray-400"}`}>
-                <div
-                  className={`w-8 h-8 rounded-full flex items-center justify-center ${selectedClothing ? "bg-blue-600 text-white" : "bg-gray-200"}`}
-                >
-                  2
+                <ArrowRight className="w-5 h-5 text-gray-400" />
+                <div className={`flex items-center space-x-2 ${selectedClothing ? "text-blue-600" : "text-gray-400"}`}>
+                  <div
+                    className={`w-8 h-8 rounded-full flex items-center justify-center ${selectedClothing ? "bg-blue-600 text-white" : "bg-gray-200"}`}
+                  >
+                    2
+                  </div>
+                  <span className="font-medium">{t("selectClothes", lang)}</span>
                 </div>
-                <span className="font-medium">{t("selectClothes", lang)}</span>
-              </div>
-              <ArrowRight className="w-5 h-5 text-gray-400" />
-              <div className={`flex items-center space-x-2 ${showResult ? "text-blue-600" : "text-gray-400"}`}>
-                <div
-                  className={`w-8 h-8 rounded-full flex items-center justify-center ${showResult ? "bg-blue-600 text-white" : "bg-gray-200"}`}
-                >
-                  3
+                <ArrowRight className="w-5 h-5 text-gray-400" />
+                <div className={`flex items-center space-x-2 ${showResult ? "text-blue-600" : "text-gray-400"}`}>
+                  <div
+                    className={`w-8 h-8 rounded-full flex items-center justify-center ${showResult ? "bg-blue-600 text-white" : "bg-gray-200"}`}
+                  >
+                    3
+                  </div>
+                  <span className="font-medium">{t("aiResult", lang)}</span>
                 </div>
-                <span className="font-medium">{t("aiResult", lang)}</span>
               </div>
             </div>
-          </div>
 
           <div className="grid lg:grid-cols-3 gap-8">
             {/* Step 1: Choose Pet */}
@@ -964,7 +907,6 @@ export default function ProductsPage() {
                             />
                             <div>
                               <h4 className="font-semibold">{clothing.name}</h4>
-                              <p className="text-blue-600 font-bold">${clothing.price}</p>
                               <Badge variant="outline" className="mt-1 text-xs">
                                 {clothing.category}
                               </Badge>
@@ -1043,7 +985,7 @@ export default function ProductsPage() {
                             className="w-full bg-blue-600 hover:bg-blue-700"
                             onClick={() => handleAddToCart(selectedClothing)}
                           >
-                            {t("addToCart", lang)} - ${availableClothes.find((c) => c.id === selectedClothing)?.price}
+                            {t("addToCart", lang)}
                           </Button>
                           <Button variant="outline" onClick={resetSelection} className="w-full bg-transparent">
                             {t("tryAnotherCombination", lang)}
@@ -1115,7 +1057,6 @@ export default function ProductsPage() {
                       <span className="text-xs text-gray-500">({product.reviews})</span>
                     </div>
                     <div className="flex items-center justify-between mb-3">
-                      <span className="font-bold text-blue-600">${product.price}</span>
                       <Badge variant="secondary" className="text-xs">
                         {product.petType}
                       </Badge>

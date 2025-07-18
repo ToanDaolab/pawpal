@@ -66,9 +66,9 @@ export function Header() {
             <Link href="/products" className="text-gray-700 hover:text-blue-600">
               {t("products", lang)}
             </Link>
-            <Link href="/about" className="text-gray-700 hover:text-blue-600">
+            {/* <Link href="/about" className="text-gray-700 hover:text-blue-600">
               {t("about", lang)}
-            </Link>
+            </Link> */}
           </nav>
 
           <div className="flex items-center space-x-4">
